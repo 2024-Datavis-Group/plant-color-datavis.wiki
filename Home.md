@@ -7,3 +7,11 @@ _Residents and visitors upload their photos, which are processed by an automated
 
 ### Typical Example
 
+1. User uploaded images
+
+
+2. Example segmentation algorithm to extract plant images
+
+
+3. Extracting colour scale to generate Voronoi diagrams and colour percentage diagrams.
+
