@@ -7,7 +7,7 @@ _Residents and visitors upload their photos, which are processed by an automated
 
 ### Typical Example
 
-1. User uploaded images
+1. Users upload their photos containing plants
 
 ![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/original.png)
 
@@ -18,5 +18,12 @@ _Residents and visitors upload their photos, which are processed by an automated
 3. Extracting colour scale to generate Voronoi diagrams and colour percentage diagrams.
 
 ![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/voronoi_22.png)
-![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/RATIO.png)
+
+![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/floral_pattern_22.png)
+
+4. On-site postcard printing
+
+![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/22_1.png)
+
+The whole process takes about 3-5 minutes.
 
