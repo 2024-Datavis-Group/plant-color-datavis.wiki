@@ -1,9 +1,11 @@
 Welcome to the plant-color-datavis wiki!
 
 This is a quick design prototype for a data visualization project.
-**Practiced at a booth at the Community Garden Festival**
+**Practiced at a booth at the XINHUA Community Garden Festival**
 
-_Residents and visitors upload their photos, which are processed by an automated algorithm to produce plant-coloured postcards. Instant prints are made on photo paper through a photo printer._
+_Residents and visitors upload their photos, which are processed by an automated algorithm to produce plant-coloured postcards. 
+
+Instant prints are made on photo paper through a photo printer._
 
 ### Typical Example
 
@@ -13,7 +15,7 @@ _**1. Users upload their photos containing plants**_
 ![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/original.png)
 
 
-**_2. Example segmentation algorithm to extract plant images_**
+**_2. Instance Segmentation algorithm to extract plant images_**
 
 
 ![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/segmentation.png)
@@ -34,4 +36,6 @@ _**4. On-site postcard printing**_
 
 
 The whole process takes about 3-5 minutes.
+
+A total of 28 postcards extracted from plant colours were generated and printed during the 6 hours of activity.
 
