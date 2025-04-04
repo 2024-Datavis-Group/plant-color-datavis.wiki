@@ -17,6 +17,6 @@ _Residents and visitors upload their photos, which are processed by an automated
 
 3. Extracting colour scale to generate Voronoi diagrams and colour percentage diagrams.
 
-![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/VORONOI.png)
+![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/voronoi_22.png)
 ![](https://github.com/Te-Li/plant-color-datavis/blob/main/resources/RATIO.png)
 
