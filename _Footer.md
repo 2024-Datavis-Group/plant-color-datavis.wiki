@@ -1,3 +1,1 @@
-Directed by _Francesca VALSECCHI_, D&I, Tongji University
-
-on Data Visualisation Course Spring 2024
+Directed by _Francesca VALSECCHI_, D&I, Tongji University on _Data Visualisation_ Course Spring 2024
