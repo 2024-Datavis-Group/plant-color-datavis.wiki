@@ -39,3 +39,5 @@ The whole process takes about 3-5 minutes.
 
 A total of 28 postcards extracted from plant colours were generated and printed during the 6 hours of activity.
 
+![alt](https://github.com/2024-Datavis-Group/plant-color-datavis/blob/main/resources/wechat_2025-10-16_110356_483.png)
+
